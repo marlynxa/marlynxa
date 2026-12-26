@@ -24,7 +24,7 @@ I'm interested in understanding how things work, solving problems, and creating 
 
 ## Current Focus
 
-- Learning Python and programming fundamentals.
+- Learning JavaScript and programming fundamentals.
 - Exploring software engineering principles.
 - Developing problem-solving skills.
 - Building practical projects and learning through experimentation.
@@ -33,7 +33,7 @@ I'm interested in understanding how things work, solving problems, and creating 
 
 **Currently exploring**
 
-- Python
+- JavaScript
 - Git & GitHub
 - Visual Studio Code
 
